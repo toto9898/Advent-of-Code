@@ -9,6 +9,8 @@
 #include <sstream>
 #include <vector>
 #include <map>
+#include <array>
+#include <numeric>
 
 #include "Constants.h"
 
