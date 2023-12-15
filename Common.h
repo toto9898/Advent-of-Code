@@ -11,6 +11,7 @@
 #include <map>
 #include <array>
 #include <numeric>
+#include <limits.h>
 
 #include "Constants.h"
 

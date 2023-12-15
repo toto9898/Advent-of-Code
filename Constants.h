@@ -2,6 +2,7 @@
 #define CONSTANTS_H
 
 enum EError {
+	SUCCESS = 0,
 	FILE_OPEN_FAILED = -100,
 	NOT_A_DIGIT,
 	INVALID_INPUT
