@@ -12,6 +12,8 @@
 #include <array>
 #include <numeric>
 #include <limits.h>
+#include <cmath>
+#include <float.h>
 
 #include "Constants.h"
 
