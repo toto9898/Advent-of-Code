@@ -14,6 +14,7 @@
 #include <limits.h>
 #include <cmath>
 #include <float.h>
+#include <stdint.h>
 
 #include "Constants.h"
 
