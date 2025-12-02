@@ -1,4 +1,4 @@
-#include "../Common.h"
+#include "../../Common.h"
 
 enum EConstants {
 	SEED_SIZE	= 20,

@@ -1,4 +1,4 @@
-#include "../Common.h"
+#include "../../Common.h"
 
 const size_t ROW_SIZE = 141;
 enum ECheckSide {

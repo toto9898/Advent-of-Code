@@ -1,4 +1,4 @@
-#include "../Common.h"
+#include "../../Common.h"
 
 const char*		INPUT_FILE	= "input.txt";
 const bool		PART2		= true;

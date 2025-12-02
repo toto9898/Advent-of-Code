@@ -1,4 +1,4 @@
-#include "../Common.h"
+#include "../../Common.h"
 
 const size_t	NUM_RACES	= 4;
 const char*		INPUT_FILE	= "input.txt";
