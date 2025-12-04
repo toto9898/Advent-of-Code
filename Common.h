@@ -15,6 +15,8 @@
 #include <cmath>
 #include <float.h>
 #include <stdint.h>
+#include <ranges>
+#include <set>
 
 #include "Constants.h"
 

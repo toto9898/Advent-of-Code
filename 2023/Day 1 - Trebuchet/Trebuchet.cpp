@@ -13,7 +13,7 @@ struct SDigitStr
 
 int IsDigit(const char* word, size_t len)
 {
-    // the strings are sorted lexicographicly for faster searching
+    // the strings are sorted lexicographically for faster searching
     constexpr static SDigitStr    digitsStr[]    = { "eight", "five", "four", "nine", "one", "seven", "six", "three", "two" };
     constexpr static int         digits[]    = { 8, 5, 4, 9, 1, 7, 6, 3, 2 };
 
