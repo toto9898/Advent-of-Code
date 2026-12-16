@@ -17,7 +17,10 @@ func ReadInput() ([]string, error) {
 		return []string{}, err
 	}
 
-	strs := strings.Split(strings.TrimRight(string(data), "\r\n"), "\n")
+	strs := strings.Split(strings.TrimSpace(string(data)), "\n")
+	for i := range strs {
+		strs[i] = strings.TrimSpace(strs[i])
+	}
 	return strs, err
 }
 
